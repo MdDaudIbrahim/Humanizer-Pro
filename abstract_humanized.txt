@@ -1,0 +1,9 @@
+# Abstract (Humanized)
+
+Port congestion, shipping delays, logistics bottlenecks, and exchange-rate swings frequently disrupt Bangladesh's ready-made garment (RMG) exports. To predict these events early, this study built an explainable machine learning framework using daily operational and economic data from 2015 through 2024, alongside projected trends extending into late 2025.
+
+We compiled a dataset of 4,018 daily observations by combining export records from the Bangladesh Garment Manufacturers and Exporters Association (BGMEA), port operations data from the Chittagong Port Authority (CPA), and USD/BDT exchange rates from Bangladesh Bank. Ten machine learning models—Logistic Regression, Decision Tree, Random Forest, Gradient Boosting, Extra Trees, AdaBoost, SVM, XGBoost, LightGBM, and CatBoost—were trained and evaluated on a chronological split using TimeSeriesSplit for hyperparameter tuning.
+
+CatBoost delivered the highest overall accuracy at 88.17%, with 92.98% precision, 72.85% recall, an 81.70% F1-score, and an AUC of 0.86. SHAP analysis identified vessel waiting count, average delay days, the USD/BDT exchange rate, and overall congestion level as the main drivers behind disruption predictions. The resulting model serves as a practical early-warning system to help exporters and supply chain managers mitigate risk proactively.
+
+Keywords—Supply Chain Disruption, Bangladesh RMG, Machine Learning, CatBoost, Explainable AI, SHAP, Predictive Analytics.
